@@ -1,0 +1,223 @@
+/* Clock Plugin CSS Styles */
+/* Add this CSS string to your loadPluginCSS() method */
+
+.clocktable-container {
+  margin: 1em 0;
+  font-family: var(--font-monospace);
+  font-size: 0.9em;
+}
+
+.clocktable-container h4 {
+  margin-bottom: 0.5em;
+  font-size: 1em;
+  font-weight: bold;
+  color: var(--text-muted);
+}
+
+.clocktable {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-primary);
+  font-family: var(--font-monospace);
+}
+
+.clocktable th {
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  padding: 8px 12px;
+  text-align: left;
+  font-weight: bold;
+  color: var(--text-normal);
+  font-size: 0.9em;
+}
+
+.clocktable td {
+  border: 1px solid var(--background-modifier-border);
+  padding: 6px 12px;
+  color: var(--text-normal);
+  vertical-align: top;
+}
+
+.category-header {
+  min-width: 200px;
+}
+
+.time-header,
+.percent-header {
+  width: 80px;
+  text-align: right;
+}
+
+.category-cell {
+  font-family: var(--font-monospace);
+  white-space: pre;
+}
+
+.time-cell,
+.percent-cell {
+  text-align: right;
+  font-family: var(--font-monospace);
+  color: var(--text-muted);
+}
+
+.clocktable tr.level-0 {
+  font-weight: bold;
+}
+
+.clocktable tr.level-0 .category-cell {
+  color: var(--text-accent);
+  font-weight: bold;
+}
+
+.clocktable tr.level-1 .category-cell {
+  color: var(--text-normal);
+  font-weight: 500;
+}
+
+.clocktable tr.level-2 .category-cell {
+  color: var(--text-muted);
+  font-weight: normal;
+}
+
+.clocktable tr.level-3 .category-cell {
+  color: var(--text-faint);
+  font-weight: normal;
+  font-style: italic;
+}
+
+.clocktable tr:hover {
+  background: var(--background-secondary-alt);
+}
+
+.clocktable tr.level-0:hover {
+  background: var(--background-modifier-hover);
+}
+
+.clocktable tr.total-row {
+  border-top: 2px solid var(--background-modifier-border);
+  background: var(--background-secondary);
+  font-weight: bold;
+}
+
+.clocktable tr.total-row .total-label {
+  color: var(--text-accent);
+  font-weight: bold;
+}
+
+.clocktable tr.total-row .total-time,
+.clocktable tr.total-row .total-percent {
+  color: var(--text-accent);
+  font-weight: bold;
+  text-align: right;
+}
+
+.clocktable tr:nth-child(even) {
+  background: var(--background-primary-alt);
+}
+
+.clocktable tr:nth-child(even):hover {
+  background: var(--background-secondary-alt);
+}
+
+/* Org-mode specific styling */
+.clocktable-container.org-mode {
+  font-family: var(--font-monospace);
+}
+
+.clocktable.org-style {
+  font-family: var(--font-monospace);
+  font-size: 0.9em;
+  border: 1px solid var(--background-modifier-border);
+}
+
+.clocktable.org-style th {
+  padding: 6px 12px;
+  text-align: left;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-secondary);
+}
+
+.clocktable.org-style td {
+  padding: 4px 12px;
+  border: 1px solid var(--background-modifier-border);
+}
+
+.clocktable.org-style .separator-row td {
+  border-top: 1px solid var(--background-modifier-border);
+  border-bottom: 1px solid var(--background-modifier-border);
+  height: 2px;
+  padding: 0;
+  background: var(--background-secondary);
+}
+
+.clocktable.org-style .total-row {
+  font-style: italic;
+  font-weight: bold;
+}
+
+.clocktable.org-style .total-headline {
+  font-style: italic;
+  color: var(--text-accent);
+}
+
+.clocktable.org-style .total-time {
+  font-style: italic;
+  font-weight: bold;
+  color: var(--text-accent);
+}
+
+.clocktable.org-style .date-row {
+  font-weight: bold;
+}
+
+.clocktable.org-style .date-headline {
+  color: var(--text-normal);
+  font-weight: bold;
+}
+
+.clocktable.org-style .date-time {
+  font-weight: bold;
+  text-align: right;
+}
+
+.clocktable.org-style .project-row {
+  font-weight: normal;
+}
+
+.clocktable.org-style .project-headline {
+  color: var(--text-muted);
+  font-family: var(--font-monospace);
+}
+
+.clocktable.org-style .project-time {
+  text-align: right;
+  font-weight: 500;
+}
+
+.clocktable.org-style .task-row {
+  font-weight: normal;
+  color: var(--text-faint);
+}
+
+.clocktable.org-style .task-headline {
+  color: var(--text-faint);
+  font-size: 0.9em;
+  font-family: var(--font-monospace);
+}
+
+.clocktable.org-style .task-time {
+  text-align: right;
+  font-size: 0.9em;
+}
+
+.clocktable.org-style .time-header,
+.clocktable.org-style .level2-header,
+.clocktable.org-style .level3-header {
+  width: 80px;
+  text-align: right;
+}
+
+.clocktable.org-style .headline-header {
+  min-width: 200px;
+}

@@ -1,0 +1,12 @@
+{
+  "name": "obsidian-clock",
+  "version": "0.0.1",
+  "main": "main.js",
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "obsidian": "latest",
+    "typescript": "^5.0.0"
+  }
+}
